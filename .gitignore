@@ -1,0 +1,11 @@
+# Raw & processed data
+*.xlsx
+*.xls
+*.csv
+*.pbix
+
+# Secrets & Python cache
+.env
+__pycache__/
+*.pyc
+.venv/
